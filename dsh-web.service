@@ -1,0 +1,21 @@
+[Unit]
+Description=DeepSeek Harness Web
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+
+# Absolute path to the dsh CLI. Replace this with the output of:
+#   command -v dsh
+# or run ./install.sh, which fills it in automatically.
+ExecStart=/path/to/dsh web
+
+Restart=on-failure
+RestartSec=3
+
+# Optional, but often useful if dsh depends on env vars
+# EnvironmentFile=%h/.config/dsh/env
+
+[Install]
+WantedBy=default.target
