@@ -2,10 +2,10 @@
 
 ## What this repo is
 
-`dsh-service` is a one-shot installer for running the DeepSeek Harness Web UI
+`dsh-as-service` is a one-shot installer for running the DeepSeek Harness Web UI
 (`dsh web`) as a systemd **user** service. It is designed to be cloned and run
 on any machine that has `dsh` installed. The canonical location is
-`https://github.com/lyuwen/dsh-service`.
+`https://github.com/lyuwen/dsh-as-service`.
 
 Files:
 
@@ -18,12 +18,12 @@ Files:
 
 ## Task: install this repo
 
-Trigger phrases from the user: "install github.com/lyuwen/dsh-service",
-"install dsh-service", "install dsh web as a service", "set up the dsh web
+Trigger phrases from the user: "install github.com/lyuwen/dsh-as-service",
+"install dsh-as-service", "install dsh web as a service", "set up the dsh web
 service", or similar. Do the following:
 
-1. **Obtain the repo.** If `dsh-service` is not already present, clone it:
-   `git clone https://github.com/lyuwen/dsh-service` (into the current
+1. **Obtain the repo.** If `dsh-as-service` is not already present, clone it:
+   `git clone https://github.com/lyuwen/dsh-as-service` (into the current
    workspace unless the user says otherwise).
 2. **Check prerequisites.** Run `command -v dsh`. If it is missing, install
    the CLI: `npm install -g @deepseek-ai/dsh`, then re-check.
